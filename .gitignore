@@ -2,6 +2,11 @@
 node_modules
 build
 tmp
+.adonisjs
+
+# Lucid ORM files
+database/schema.ts
+
 
 # Secrets
 .env
